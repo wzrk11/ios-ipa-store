@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "kazumi",
+    "name": "Kazumi",
+    "developerName": "Predidit",
+    "subtitle": "开源番剧采集与在线播放器",
+    "localizedDescription": "Kazumi 是一个基于自定义规则的开源番剧采集与在线观看客户端，支持 iOS / Android / macOS / Windows / Linux。安装包为官方未签名 IPA，需自行签名或用 LiveContainer / AltStore / SideStore 安装。",
+    "category": "entertainment",
+    "tintColor": "#6C5CE7",
+    "repo": "Predidit/Kazumi",
+    "assetPattern": "^Kazumi_ios_.*_no_sign\\.ipa$"
+  },
+  {
+    "slug": "facet",
+    "name": "Facet",
+    "developerName": "huamidev",
+    "subtitle": "钱包卡面 / 图标 / 状态栏自定义工具",
+    "localizedDescription": "Facet 是适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整与通话录音静音等，支持 iOS 16.0–27.x 与巨魔设备。",
+    "category": "utilities",
+    "tintColor": "#C8A15A",
+    "repo": "huami1314/Facet",
+    "assetPattern": "^Facet_.*\\.ipa$"
+  },
+  {
+    "slug": "lightnovel-shelf",
+    "name": "轻书架",
+    "developerName": "LightNovelShelf",
+    "subtitle": "开源轻小说阅读器",
+    "localizedDescription": "轻书架（LightNovelShelf）官方 Flutter 客户端，支持书架管理、在线阅读、字号与背景自定义、GitHub Gist 同步。安装包为官方未签名 IPA，需自行签名后安装。",
+    "category": "books",
+    "tintColor": "#3B6FE0",
+    "repo": "LightNovelShelf/Flutter",
+    "assetPattern": "^app-ios-unsigned\\.ipa$"
+  },
+  {
+    "slug": "gestaltx",
+    "name": "GestaltX",
+    "developerName": "huamidev",
+    "subtitle": "MobileGestalt 编辑工具",
+    "localizedDescription": "GestaltX 是适用于 iPhone 和 iPad 的 MobileGestalt 编辑工具，可修改地区代码、设备预设、灵动岛 / AOD / Apple 智能等系统功能标记，并支持备份与逐项还原。面向 iOS / iPadOS 26.0–27.4 Beta。",
+    "category": "utilities",
+    "tintColor": "#8B6F47",
+    "repo": "huami1314/GestaltX",
+    "assetPattern": "^GestaltX_.*\\.ipa$"
+  },
+  {
+    "slug": "ipadn",
+    "name": "iPadn",
+    "developerName": "mengangs",
+    "subtitle": "App Store 应用包搜索、下载与安装",
+    "localizedDescription": "iPadn 可以在 iPhone / iPad 上搜索、下载已购应用的历史版本并安装，支持 iPhone、iPad、Apple TV 与 Mac 应用。安装包为官方未签名标准版 IPA，需自行签名或通过签名工具安装。",
+    "category": "utilities",
+    "tintColor": "#4A4A4A",
+    "repo": "mengangs/ipadn",
+    "assetPattern": "^iPadn-[0-9.]+-unsigned\\.ipa$"
+  }
+]
