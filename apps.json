@@ -1,0 +1,118 @@
+{
+  "name": "My IPA Source",
+  "identifier": "local.ipa.source",
+  "subtitle": "个人自用软件源",
+  "description": "由 GitHub Actions 自动同步上游开源项目 Release 的个人 LiveContainer / AltStore 软件源。",
+  "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/source.png",
+  "website": "https://github.com/wzrk11/ios-ipa-store",
+  "tintColor": "#3B6FE0",
+  "featuredApps": [
+    "com.example.kazumi",
+    "com.huami.facet",
+    "app.lightnovel.shelf",
+    "com.huami.gestultx",
+    "app.local.iPadn"
+  ],
+  "apps": [
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "开源番剧采集与在线播放器",
+      "localizedDescription": "Kazumi 是一个基于自定义规则的开源番剧采集与在线观看客户端，支持 iOS / Android / macOS / Windows / Linux。安装包为官方未签名 IPA，需自行签名或用 LiveContainer / AltStore / SideStore 安装。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/kazumi.png",
+      "tintColor": "#6C5CE7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\n- 新增超分辨率着色器缓存支持 (@Predidit)\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/kazumi-2.5.1.ipa",
+          "size": 31561544,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "钱包卡面 / 图标 / 状态栏自定义工具",
+      "localizedDescription": "Facet 是适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整与通话录音静音等，支持 iOS 16.0–27.x 与巨魔设备。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/facet.png",
+      "tintColor": "#C8A15A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- **New System Tweaks** (apply on Refresh SpringBoard): **numeric Wi-Fi / signal RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center** (tap left time or right signal/battery area outside the Dynamic Island pill), **suppress “No SIM Card Installed” alerts**, **allow window resizing for all apps**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notification banners during screen sharing, haptic tap on Raise to Wake, and show internal diagnostic widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with verified backups, save themes locally, and restore original artwork.\n- **Wallet Card Face gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, bulk apply across all Wallet cards, and `.json` skin pack import/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary/secondary SIM badge labels (#68), named status bar presets, full settings/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Improved & Fixed\n\n- **System file write safety hardening**: added strict per-key `SystemStatus.framework` subclass validation and live `STStatusBarData` unarchive verification before writing `StatusBarOverrides.archive`, removed premature file truncation, and added byte-for-byte readback verification with automatic rollback.\n- **Refined per-module activation & `cfprefsd` cache synchronization**: flushes `cfprefsd` before and after preference file writes so Refresh SpringBoard immediately loads updated `.GlobalPreferences` / domain keys without reverting them, posts…",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/facet-0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "轻书架",
+      "bundleIdentifier": "app.lightnovel.shelf",
+      "developerName": "LightNovelShelf",
+      "subtitle": "开源轻小说阅读器",
+      "localizedDescription": "轻书架（LightNovelShelf）官方 Flutter 客户端，支持书架管理、在线阅读、字号与背景自定义、GitHub Gist 同步。安装包为官方未签名 IPA，需自行签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/lightnovel-shelf.png",
+      "tintColor": "#3B6FE0",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "date": "2026-11-25T03:28:26Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/LightNovelShelf/Flutter/compare/v1.13.2...v1.13.3",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/lightnovel-shelf-1.13.3.ipa",
+          "size": 11911212,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt 编辑工具",
+      "localizedDescription": "GestaltX 是适用于 iPhone 和 iPad 的 MobileGestalt 编辑工具，可修改地区代码、设备预设、灵动岛 / AOD / Apple 智能等系统功能标记，并支持备份与逐项还原。面向 iOS / iPadOS 26.0–27.4 Beta。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/gestaltx.png",
+      "tintColor": "#8B6F47",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/gestaltx-1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 应用包搜索、下载与安装",
+      "localizedDescription": "iPadn 可以在 iPhone / iPad 上搜索、下载已购应用的历史版本并安装，支持 iPhone、iPad、Apple TV 与 Mac 应用。安装包为官方未签名标准版 IPA，需自行签名或通过签名工具安装。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/ipadn.png",
+      "tintColor": "#4A4A4A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\n\n#### Fixes & Improvements Since v2.3.4\n\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\n  - Fixes a crash on iOS 27.2 beta 2 when l…",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/ipadn-2.3.5.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ]
+}
