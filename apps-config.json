@@ -1,5 +1,16 @@
 [
   {
+    "slug": "erosion",
+    "name": "Erosion",
+    "developerName": "jailbreakdotparty / Kianuni",
+    "subtitle": "iOS 系统自定义工具箱（中英双语防白苹果版）",
+    "localizedDescription": "Erosion 是基于 worse_query 沙盒逃逸的 iOS / iPadOS 系统自定义工具箱，可修改 MobileGestalt、锁屏壁纸、拨号键盘主题并浏览容器文件。本仓库收录 Kianuni 维护的中英双语加固分支 Erosion-CN v1.0.12，新增 Splork（hotd0g）兼容通道，支持 iOS 26.x（部分）及 iOS 27.0–27.4 beta。侧载需保留至少一个 App Group 权限。",
+    "category": "utilities",
+    "tintColor": "#C36B3A",
+    "repo": "Kianuni/Erosion-CN",
+    "assetPattern": "^Erosion_v[0-9.]+_Bilingual\\.ipa$"
+  },
+  {
     "slug": "kazumi",
     "name": "Kazumi",
     "developerName": "Predidit",

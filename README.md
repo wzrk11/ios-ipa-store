@@ -16,6 +16,7 @@ https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/apps.json
 
 | 应用 | Bundle ID | 版本 | 上游仓库 | 说明 |
 | --- | --- | --- | --- | --- |
+| Erosion | `com.jbdotparty.Erosion` | 1.0.12 | [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | iOS 系统自定义工具箱（中英双语防白苹果版，基于 jailbreakdotparty/Erosion） |
 | Kazumi | `com.example.kazumi` | 2.5.1 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 开源番剧采集与在线播放器 |
 | Facet | `com.huami.facet` | 0.2.6 | [huami1314/Facet](https://github.com/huami1314/Facet) | 钱包卡面 / 图标 / 状态栏自定义工具 |
 | 轻书架 | `app.lightnovel.shelf` | 1.13.3 | [LightNovelShelf/Flutter](https://github.com/LightNovelShelf/Flutter) | 开源轻小说阅读器 |
@@ -42,6 +43,6 @@ https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/apps.json
 
 ## 免责声明
 
-- 本仓库仅收录各开源项目**官方发布**的安装包，版权归各自作者所有，遵循各自的开源许可证。
+- 本仓库仅收录各开源项目（或其官方维护分支）**官方发布**的安装包，版权归各自作者所有，遵循各自的开源许可证。
 - 所有 IPA 均来自上游 Release，未做任何修改；使用未签名应用存在一定风险，请自行判断并承担。
 - 本仓库与 Apple Inc. 无关。
