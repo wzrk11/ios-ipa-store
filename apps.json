@@ -7,6 +7,7 @@
   "website": "https://github.com/wzrk11/ios-ipa-store",
   "tintColor": "#3B6FE0",
   "featuredApps": [
+    "com.jbdotparty.Erosion",
     "com.example.kazumi",
     "com.huami.facet",
     "app.lightnovel.shelf",
@@ -14,6 +15,26 @@
     "app.local.iPadn"
   ],
   "apps": [
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty / Kianuni",
+      "subtitle": "iOS 系统自定义工具箱（中英双语防白苹果版）",
+      "localizedDescription": "Erosion 是基于 worse_query 沙盒逃逸的 iOS / iPadOS 系统自定义工具箱，可修改 MobileGestalt、锁屏壁纸、拨号键盘主题并浏览容器文件。本仓库收录 Kianuni 维护的中英双语加固分支 Erosion-CN v1.0.12，新增 Splork（hotd0g）兼容通道，支持 iOS 26.x（部分）及 iOS 27.0–27.4 beta。侧载需保留至少一个 App Group 权限。",
+      "iconURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/icons/erosion.png",
+      "tintColor": "#C36B3A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "localizedDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveContainer` on `27.3+` requires one extra empty fallback `App Group`).\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增 `iOS / iPadOS 27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 沙盒兼容通道，支持 `MobileGestalt` 读写及 `/var/mobile` 应用数据、共享组（`AppGroup`）与媒体目录管理。\n- 新增 `iOS 27.3` 的 `CSStore2` 应用与插件记录解析布局，保持第三方应用容器与中英文名称快速映射。\n- 新增同名文件夹导入「合并（覆盖同名文件，保留其余）」选项，支持 SQLite 伴随文件（`-wal` / `-shm` / `-journal`）联动校验与异常自动回滚。\n- 新增文本查看器系统原生页内关键词查找，支持在只读或编辑状态下跳转上/下一处匹配。\n- 新增内置图片查看器，支持 `WebP`、`GIF`、`APNG`、`PNG`、`JPEG`、`HEIC` 等动静态图片预览、无扩展名图片缓存文件识别、对比度背景切换及双指/双击缩放。\n- 调整目录递归搜索与最大 100 文件分析的定位操作，点击定位自动进入文件所在目录并滚动居中高亮目标项。\n- 修了 `/var` 与 `/private/var` 沙盒路径规范化及句柄引用计数释放边界，并为 `27.3+` 下不可达的非 `MobileGestalt` `/var/containers` 目录补充即时提示。\n- 新增设置页对 `lostfnm (hotd0g)` 与 `huami1314 (Splork)` 的开源致谢。\n\n#### English\n- Added the `Splork (hotd0g)` sandbox compatibility route for `iOS / iPadOS 27.3 beta 2+`, `27.3`, `27.4 beta`, and `26.7.3+`, supporting `MobileGestalt` read/write and `/var/mobile` app data, `AppGroup`, and media directory tools.\n- Added `iOS 27.3` `CSStore2` bundle and plugin record layout support for fast container and localized app name resolution.\n- Added a *Merge (Replace Matching Files)* option when importing colliding folders, preserving untouched local files with SQLite `-wal` / `-shm` / `-journal` companion safety and automatic rollback on failure.\n- Added native iOS in-file Find navigator support to the text viewer across read-only and editing modes.\n- Added a built-in image viewer supporting static and animated `WebP`, `GIF`, `APNG`, `PNG`, `JPEG`, `HEIC`, and extensionless cached image files with contrast background toggle and pinch/double-tap zoom.\n- Adjusted recursive folder search and Top 100 largest files locate actions to open the parent directory and auto-scroll to highlight the target item.\n- Fixed `/var` vs `/private/var` path canonicalization and sandbox handle reference-counting boundaries, with clear notices for unreachable `/var/containers` paths on `27.3+`.\n- Added credits for `lostfnm (hotd0g)` and `huami1314 (Splork)` in Settings.\n\n完整记录 / Changelog: [CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md) · 使用指南 / Guide: [USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)\n\n### 下载与校验 / Install & Checksum\n\n- SideStore / AltStore / Feather 自动更新源 / Source URL: `https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json`\n- 安装包 / IPA Asset: `Erosion_v1.0.12_Bilingual.ipa` (`7186804` bytes)\n- SHA-256: `3c847b12482136fb53f97ef56bc3c6c5a20baca252b68f50ae99e7bf280c90c6`",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/erosion-1.0.12.ipa",
+          "size": 7186804,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
     {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
