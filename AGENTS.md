@@ -1,6 +1,6 @@
 # AGENTS.md · 工作指南（给后续维护的 AI / 开发者）
 
-本仓库是一个 **AltStore / LiveContainer 格式的软件源**：仓库里直接存放 IPA，`apps.json` 是源清单，GitHub Actions 每 6 小时检查一次上游仓库并自动同步新版本。
+本仓库是一个 **AltStore / LiveContainer 格式的软件源**：仓库里直接存放 IPA，`apps.json` 是源清单，GitHub Actions 每小时检查一次上游仓库并自动同步新版本。
 
 > 下次你想让 AI 帮忙“再加一个 IPA 进来”时，直接把本文件丢给它，并说清楚“要加的 App 名称 + GitHub 仓库（或 IPA 文件）”。
 
@@ -15,7 +15,7 @@
 ├── ipas/                  # 实际 IPA 文件，命名为 <slug>-<版本>.ipa（手动包除外）
 ├── icons/                 # 从 IPA 提取的应用图标 <slug>.png（脚本生成）
 ├── scripts/build_source.py# 构建脚本：查上游 → 下载 IPA → 解析 Info.plist → 写 apps.json
-└── .github/workflows/update.yml  # 每 6 小时自动同步 + 心跳保活
+└── .github/workflows/update.yml  # 每小时自动同步 + 心跳保活
 ```
 
 ## 2. 新增一个 IPA（两种情形）
@@ -87,7 +87,7 @@ GITHUB_TOKEN=<可选，有则配额更高> python scripts/build_source.py --repo
 
 ## 4. 自动更新与保活
 
-- `.github/workflows/update.yml`：`cron: 0 */6 * * *` + `workflow_dispatch` + 配置变更时 push 触发。
+- `.github/workflows/update.yml`：`cron: 0 * * * *` + `workflow_dispatch` + 配置变更时 push 触发。
 - 提交时用 `git add apps.json ipas icons`，不要 `git add -A`，避免把临时文件带进去。
 - GitHub 会在一段时间无提交后停用定时任务；工作流里的 keepalive 步骤在 `.last-checked` 超过 25 天未更新时提交一次心跳，不要删除 `.last-checked` 机制。
 - Actions 自带 `GITHUB_TOKEN`（5000 次/小时），无需额外配置 Secret。

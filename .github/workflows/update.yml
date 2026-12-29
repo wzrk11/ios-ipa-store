@@ -2,7 +2,7 @@ name: Sync apps from upstream
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # 每 6 小时检查一次上游 Release
+    - cron: "0 * * * *" # 每小时检查一次上游 Release
   workflow_dispatch: # 支持手动触发
   push:
     paths:

@@ -1,6 +1,6 @@
 # My IPA Source
 
-个人自用的 AltStore / LiveContainer 软件源。仓库内直接存放 IPA，`apps.json` 为源清单，GitHub Actions 每 6 小时自动检查上游开源项目的 Release 并同步新版本。
+个人自用的 AltStore / LiveContainer 软件源。仓库内直接存放 IPA，`apps.json` 为源清单，GitHub Actions 每小时自动检查上游开源项目的 Release 并同步新版本。
 
 ## 源地址
 
@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/apps.json
 
 1. 在 LiveContainer 的「源」页面添加上述源地址。
 2. 进入源后选择应用安装；这些安装包多为**未签名 IPA**，LiveContainer / SideStore / AltStore 会自动处理签名，手动安装则需自行签名。
-3. 上游发布新版本后，最多 6 小时源里就会出现更新，直接在客户端内更新即可。
+3. 上游发布新版本后，最多 1 小时源里就会出现更新，直接在客户端内更新即可。
 
 也可以直接到 `ipas/` 目录下载对应 IPA 文件。
 
