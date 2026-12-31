@@ -66,11 +66,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.8",
-          "date": "2026-12-30T20:09:16Z",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
-          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/facet-0.4.8.ipa",
-          "size": 4244344,
+          "version": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://raw.githubusercontent.com/wzrk11/ios-ipa-store/main/ipas/facet-0.4.12.ipa",
+          "size": 4251661,
           "minOSVersion": "16.0"
         }
       ]
